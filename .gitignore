@@ -1,0 +1,14 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+.vs/
+.vscode/
+.idea/
+
+*.log
+*.suo
+*.user
+*.userprefs
